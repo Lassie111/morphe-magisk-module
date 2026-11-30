@@ -160,9 +160,9 @@ wait
 _clean_tmp
 if [ -z "$(ls -A1 "${BUILD_DIR}")" ]; then abort "All builds failed."; fi
 
-log "\nInstall [ReVanced/GmsCore](https://github.com/ReVanced/GmsCore/releases) for non-root YouTube, YT Music and Google Photos"
+log "\nInstall [MorpheApp/MicroG-RE](https://github.com/MorpheApp/MicroG-RE/releases) for non-root YouTube, YT Music and Google Photos"
 log "Use [zygisk-detach](https://github.com/j-hc/zygisk-detach) module to detach YouTube and YT Music from Play Store (root)"
-log "\n[revanced-magisk-module](https://github.com/Lassie111/revanced-magisk-module)"
+log "\n[morphe-magisk-module](https://github.com/Lassie111/morphe-magisk-module)"
 log "$(cat "$TEMP_DIR"/*/changelog.md)"
 
 SKIPPED=$(cat "$TEMP_DIR"/skipped 2>/dev/null || :)
