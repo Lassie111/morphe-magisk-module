@@ -37,9 +37,3 @@ patches-source = "rushiranpise/morphe-patches"
 build-mode = "both"
 arch = "arm64-v8a"
 apkmirror-dlurl = "https://www.apkmirror.com/apk/google-inc/photos/"
-
-[GooglePhotos-Akash-Sriram]
-patches-source = "Akash-Sriram/morphe-google-photos"
-build-mode = "both"
-arch = "arm64-v8a"
-apkmirror-dlurl = "https://www.apkmirror.com/apk/google-inc/photos/"
