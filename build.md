@@ -1,4 +1,5 @@
 GooglePhotos: 8.2.1.1030128190  
+GooglePhotos-rushiranpise: 7.98.0.1007591100  
 Music-Morphe: 9.35.54  
 YouTube-Morphe: 21.35.448  
 
@@ -12,7 +13,11 @@ Patches: MorpheApp/morphe-patches/patches-2.8.0.mpp
 Patches: RookieEnough/De-Vanced/patches-1.8.0.mpp  
 [Changelog](https://github.com/RookieEnough/De-Vanced/releases/tag/v1.8.0)
 
-CLI: MorpheApp/morphe-cli/morphe-desktop-2.8.0-all.jar    
+CLI: MorpheApp/morphe-cli/morphe-desktop-2.8.0-all.jar  
+Patches: rushiranpise/morphe-patches/patches-1.24.0.mpp  
+[Changelog](https://github.com/rushiranpise/morphe-patches/releases/tag/v1.24.0)  
 
 Skipped:  
+Patches: RookieEnough/De-Vanced/patches-1.8.0.mpp  
 Patches: rushiranpise/morphe-patches/patches-1.24.0.mpp                        
+Patches: MorpheApp/morphe-patches/patches-2.8.0.mpp    
